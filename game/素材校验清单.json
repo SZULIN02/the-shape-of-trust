@@ -1,0 +1,247 @@
+[
+  {
+    "file": "assets/bun.png",
+    "sha256": "4e7654df0f43e97e921b2e32b134a10280a966fef489c446befdd46cd936c871",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/conclusion/summary.png",
+    "sha256": "2cf84c4d21dd893617256b93d9e867c7006f3f289c4839e1f80e54be42d77479",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/evolution/evolution_intro.png",
+    "sha256": "c6b8ad7c987803995124ca2bb6b8f7e320c67305d2a5c2bac7a4d7ab9bf19788",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/iterated/iterated_coin.json",
+    "sha256": "d12809378ceb9449e7a655ccf09c5b39e66911afc0e821b26a548e04b10b0b6f",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/iterated/iterated_coin.png",
+    "sha256": "67ac157c701c8bc24ce56347400a2d458329e0e22e1cb74e2a4de0ffe24ec7cf",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/iterated/iterated_machine.json",
+    "sha256": "1d623c719967679ff6613d031fd06c626ffccde0ae0acd590f6384eaf79aec6b",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/iterated/iterated_machine.png",
+    "sha256": "02a81f0c3362587f44dcb35a53e03daa6ce2594986fd43df5d3b5cca1998e7c5",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/iterated/iterated_payoffs.json",
+    "sha256": "595eed98e8c7b1e0f030134e53a1c23dce6a6a9b594de2256dd94e23910c26f5",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/iterated/iterated_payoffs.png",
+    "sha256": "9d66a1d262ca01ccf6f1e43488fa393c3b9fb9569b5d52b3abf07fd9aebe3421",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/iterated/iterated_peep.json",
+    "sha256": "e382b0f9445edcad919af0391793d7125dc8253c30af6dba19da2ca5938778a2",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/iterated/iterated_peep.png",
+    "sha256": "c2c069f8c789af2e19f946fa2440bd375e6e9a6fc31b0933641a788296083c3f",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/iterated/iterated_scoreboard.png",
+    "sha256": "c55a68de4af04a031c9eefcc6b9171f821be388fd99b1d978510b83b4da36849",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/sounds/bg_music.mp3",
+    "sha256": "21d7644bf61d8a81fe4aeac7637f8d3f07380d8113b0299c15ddde4c1d6fb2cc",
+    "origin": "Komiku / Bleu · CC0"
+  },
+  {
+    "file": "assets/sounds/bonk.wav",
+    "sha256": "35163f88f9c4578f5af67e8b5965970f5c8dbe389508b887a3dd9773c4f539c9",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/button1.wav",
+    "sha256": "a6f94166499e8acd933244d8eb915becf7ea1f10f3f06e04922e4ad33ab6ef7f",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/button2.wav",
+    "sha256": "02bf277bc75772872a31d52facc148f902bcf0dbca9c64084533c3195f859171",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/button3.wav",
+    "sha256": "93a9e33463fced48906aca777530a009cf6422a294c5ca2be51470646f9ec3ce",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/coin_get.wav",
+    "sha256": "1c94b6086adb5cb00cda0e79c93e210e1ecc05bd22406c82a77b986bec5de5a6",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/coin_insert.wav",
+    "sha256": "b29120bee1cbd38ac89bf1e35bab6e78a82c428293d80673d2cf9a762e8f8438",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/evil_laugh.wav",
+    "sha256": "9d9d9b2a047ec857f50d93edfe7ccef8bdbb7b4e2ed0d1081a88d31f6142221b",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/machine_start.wav",
+    "sha256": "019c7ecdcc832c1ca47b979e76ae32cfe8c2cbd3e56306355347e65df7e8dc6c",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/scratch_in.wav",
+    "sha256": "008b89401710f0123cb69d6e550c92d39281da5fca24c981c37b5c2bf76992ba",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/scratch_out.wav",
+    "sha256": "fd168c1c30e1a87dbb5ee9a7bb831f788e7bebc2c50cf69787c5480869c29860",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/squeak.wav",
+    "sha256": "b5ead9b4e03f3b5429ee376b3f3ccd9483936403780c65434aae2417cadcb0ea",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/thump.wav",
+    "sha256": "1b09776161d2bbc56e3b2f0d3a2e65f39a6d14d324946c79cf37379004c6981a",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/sounds/whoosh.wav",
+    "sha256": "dbee95fba35cd73a6c2b7e2e0d78c33555b103576a6d03036ceea25995755e8d",
+    "origin": "合成音效.cjs · CC0"
+  },
+  {
+    "file": "assets/splash/connection.json",
+    "sha256": "7e8cd92b84f45c059b9ba6f15366430fbcd48af5f95e55d09843d129b54d09c9",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/splash/connection.png",
+    "sha256": "2f0f0f13161400c459ca3da9ff61b619cc8b2f6873ab3b05723fab857ce8430c",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/splash/splash_peep.json",
+    "sha256": "59e156701b00e957aba31adeb972359f1e96bef58be22a17efb16fc42fbc1c27",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/splash/splash_peep.png",
+    "sha256": "a85e2819950b3eca0c26a036181b656e4370eaa90ea3634de6034dd068b0579f",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/tournament/connection_flower.json",
+    "sha256": "4524ca4f77c7932f64c0c39b86d650c04844f5079f94035fd9e9627812ba3e2c",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/tournament/connection_flower.png",
+    "sha256": "e12998a9e9bef6d713443d26f7f03b6dca5aecb7cd2d8c6b4f09ae3d28ff94cc",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/tournament/peep_characters.png",
+    "sha256": "72ac77f02afc0c310bac7b54a73ba253e6d33c39a15e1863b11e55a59f867832",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/tournament/score_small.png",
+    "sha256": "02c5ce6da3b2c282ad3aaf026d695a1236a330e027733eee252fbbf20ff5fca4",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/tournament/tournament_peep.json",
+    "sha256": "3616f58908da6fb105c60574a1411523c5773a3b424b78603425a2d5e31414ad",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/tournament/tournament_peep.png",
+    "sha256": "cd462a275e6ca9a75eae7ebb8838f7c2dfc31c8c6b6195d211864a6267c6dd84",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/button.png",
+    "sha256": "5201f6fc8b099cb049b5f1524dcd28eb6045f3f69d315ce0ed9e252c735ee622",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/button_long.png",
+    "sha256": "21846ff21f240b0a3a2b405d1129113cd3b74d76be341b5d239bac411c28fde7",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/button_short.png",
+    "sha256": "e4aba3f3fc4d6903623721280f22f5083cf7caaa2d55879913f8e357551f3634",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/payoffs_ui.png",
+    "sha256": "87d8b828bf305c0d064704ae865692201869f0ee72d24886475526298dbe5c3b",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/sandbox_hats.png",
+    "sha256": "8d84e433a3d3764e4590748950d022855665021df565c44e84be2826393de8de",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/sandbox_incdec.png",
+    "sha256": "0a0d97e6d9b995f17031f8295ba88162eb29c48a5f5e12385eb817ae600c3cc8",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/sandbox_tabs.png",
+    "sha256": "09ad8e00f5c9c4db0ea9f9fd39197b6de0d3e4959c06b7e34b509e0f381d6223",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/scratch.png",
+    "sha256": "33dd5d4cc57ad7a60c9291350f1f2bd3bece572be970c8d84339bf6a657b3548",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/slider_bg.png",
+    "sha256": "d57e538647c077e140290eaa681b734f0ddb0cb4736a58eccffb36edb36b2ab8",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/slider_knob.png",
+    "sha256": "3a7eb9d17207c2fb40b225d1617436b3e1ba00a4f626f51d0ac48903890be444",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "assets/ui/sound.png",
+    "sha256": "c5c2907c3767851f10270ede0fde2419bf740aa043516352aaf1b947ee062f1e",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  },
+  {
+    "file": "css/Kuai.ttf",
+    "sha256": "812a6fc1fe54b6d73a419245c32dfeba8aa33104d5be90d1cf6af082007cb71d",
+    "origin": "ZCOOL KuaiLe 2.001 · SIL OFL 1.1"
+  },
+  {
+    "file": "favicon.png",
+    "sha256": "3f4f75a6dfa776498ce61600d5d2f8e7931ffe4a4047e0c12290acd5d0b22979",
+    "origin": "Nicky Case / The Evolution of Trust · CC0"
+  }
+]

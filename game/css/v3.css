@@ -1,0 +1,95 @@
+body,.button #text,#sandbox_tabs .hitbox,.sandbox_pop_label,.label,.textbox{
+ font-family:Kuai,STKaiti,KaiTi,"Kaiti SC","Microsoft YaHei",sans-serif;
+}
+body{color:#343434;touch-action:manipulation}
+.brush{font-family:STXingkai,STKaiti,KaiTi,serif;font-size:1.16em;letter-spacing:.035em}
+#main{height:calc(100% - var(--foot,60px))}
+#footer{bottom:0;transform-origin:left bottom;width:var(--fw,100%);color:white}
+#translations{width:auto;line-height:40px;font-size:17px;color:#ccc}
+#aux{position:absolute;right:18px;top:0;height:60px;display:flex;align-items:center;gap:18px}
+#aux button{color:#ddd;font-size:19px;border:0}
+#sound #sound_on,#sound #sound_off{font-size:22px}
+#slideshow{user-select:none}
+#slideshow_container{transform:scale(var(--zoom,1))}
+#sound{z-index:3}
+button{font:inherit;cursor:pointer;background:none;border:0;color:inherit;padding:0}
+button:hover,.lnk:hover{color:#df4538!important}
+:focus-visible{outline:2px dashed #d85040;outline-offset:4px}
+.button #text{font-size:23px;white-space:nowrap;line-height:30px}
+.textbox{line-height:1.35}
+.textbox>div{position:relative}
+.machine{transition:none}
+.machine .label{color:white}
+.machine .label[style*="51, 51, 51"]{color:#f7f7f7!important}
+.machine .label{pointer-events:none}
+.textbox b,.hot{color:#d94737;font-weight:normal}
+.textbox small,.sub{font-size:18px;color:#737373}
+.lnk{color:#626262;border-bottom:1.5px dashed #999;white-space:nowrap;line-height:1.3}
+.tag{font-size:23px}
+.tag strong{font-weight:normal;font-size:34px;margin:0 9px;vertical-align:-2px;color:#333}
+.note{animation:appear .26s ease-out}
+@keyframes appear{from{opacity:.1;transform:translateY(5px)}}
+#slideshow .machine{transform-origin:top left}
+.machine .label{font-size:15px!important}
+.track{display:flex;justify-content:center;align-items:center;gap:8px;height:31px}
+.track em{width:56px;text-align:right;font-size:17px;color:#777;font-style:normal;margin-right:5px}
+.mark{display:inline-grid;place-items:center;position:relative;width:26px;height:26px;box-sizing:border-box;border:2.4px solid #444;border-radius:56% 46% 52% 47%;background:#ffe065;box-shadow:inset 0 -3px #e8b63a;font:17px Kuai;color:#654d21;transform:rotate(-5deg)}
+.mark:nth-child(odd){transform:rotate(5deg);border-radius:45% 54% 50% 52%}
+.mark.no{color:#ce493c;border-color:#c94838;background:#fff;box-shadow:none}
+.mark.no:after{content:"";position:absolute;width:112%;height:2px;background:#cc4434;transform:rotate(-42deg)}
+.mark.empty{border:2px dashed #ccc;box-shadow:none;background:none;color:#aaa}
+.mark.pick:hover,.mark.focus{outline:2px dashed #3181c7;outline-offset:3px;transform:translateY(-3px)}
+.mark.edge{animation:drop .38s ease-out}
+@keyframes drop{from{opacity:.15;transform:translateY(-12px) rotate(40deg)}}
+.pairTrack .track{gap:7px}
+.pairTrack .track em{width:42px}
+.pairTrack .mark{width:25px;height:25px}
+.muted{opacity:.43}
+.slider{touch-action:none}
+#sandbox_tabs,.sandbox_page{font-size:19px}
+.sandbox_pop_label{font-size:18px}
+.sandbox_pop_label:last-of-type{pointer-events:none}
+.sandbox_pop_label+.sandbox_pop_label{pointer-events:none}
+.sandbox_pop .rule-link{pointer-events:auto;cursor:pointer}
+.sandbox_pop_label.rule-link{border-bottom:1px dashed currentColor;padding-bottom:2px}
+.sandbox_pop .rule-link:hover{filter:brightness(.74)}
+.rule-note{line-height:1.48;text-align:left}
+.rule-note b{color:#784599}
+.rule-note p{margin:0 0 8px}
+.reason{font-size:20px;line-height:1.35;color:#754b97}
+.sandbox_pop .sandbox_pop_icon.rule-link:focus-visible{outline:2px dashed #905eac}
+.learner-tag{cursor:pointer;text-decoration:underline dotted;text-underline-offset:5px}
+.sandbox_page .extras{position:absolute;top:286px;width:420px;line-height:1.6}
+.hits{position:absolute;width:35px;height:40px;border-radius:100%;z-index:2}
+.hits:hover,.hits.active{outline:2px dashed #ce4636}
+#worldTools{position:absolute;left:0;top:0;width:960px;display:flex;align-items:center;justify-content:space-evenly;gap:6px;height:60px;font-size:18px}
+.textbox>#worldTools{position:relative}
+.object.machine{transition:none}
+.object#scoreboard{pointer-events:none}
+#slideshow .sandbox_page .label{line-height:1.3}
+.textbox .mark{line-height:1.2}
+.textbox .track em{white-space:nowrap}
+.soft-note{color:#777;font-size:19px}
+.tiny{font-size:16px;color:#666;line-height:1.5}
+#worldTools button{font-size:18px}
+#rotate{display:none}
+@media(orientation:portrait) and (max-width:510px){#rotate{display:block;position:absolute;top:6%;text-align:center;width:100%;font-size:17px;color:#999}}
+@font-face{font-family:Kuai;src:url(Kuai.ttf) format('truetype');font-display:swap}
+body,.button #text,#sandbox_tabs .hitbox,.sandbox_pop_label,.label,.textbox,.brush,.textbox *{font-family:Kuai,"Microsoft YaHei",sans-serif!important}
+
+.lessonTrail .track{height:25px}
+.lessonTrail .mark{width:22px;height:22px;font-size:15px}
+.current{animation:flow .95s infinite linear}
+@keyframes flow{to{stroke-dashoffset:-26}}
+.experiment{display:flex;align-items:center;flex-direction:column;gap:5px;width:250px;line-height:1.2}
+.experiment canvas{width:69px;height:60px;object-fit:contain}
+.experiment small{font-size:17px;color:#656565}
+.experiment:hover canvas{transform:rotate(-9deg)}
+@media(max-width:760px){#aux{gap:7px;right:8px}#aux button{font-size:16px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+
+.thread32{opacity:.72;overflow:visible}.source32{color:#28658c;text-underline-offset:4px}.source32:hover{color:#d44}@media(prefers-reduced-motion:no-preference){.thread32 path{stroke-dasharray:1;animation:draw32 .55s ease-out backwards}}@keyframes draw32{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+
+.example32 .track{height:48px;gap:38px;padding-right:96px}.example32 .track em{width:96px;font-size:20px}.example32 .mark{width:34px;height:34px;font-size:20px}.example32 .focus{outline-width:3px;outline-offset:4px}
+
+.noteTrail .track{height:40px;gap:8px;padding-right:12px}.noteTrail .track em{width:78px;font-size:18px}.noteTrail .mark{font-size:16px}

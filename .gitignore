@@ -1,0 +1,4 @@
+game/qa/
+node_modules/
+*.zip
+*.part
