@@ -24,7 +24,20 @@ const p=async(...labels)=>{for(const l of labels){console.log(l);await click(l);
 const tap=async label=>{await page.getByText(label,{exact:true}).first().click();await wait(280);await page.waitForFunction(()=>!Stage.running&&!Scratcher.isTransitioning)};
 assert.equal(await page.locator('#select .dot').count(),7);
 const jump=async i=>{await page.locator('#select .dot').nth(i).click();await wait(600);await page.waitForFunction(()=>!Scratcher.isTransitioning)};
+const checkTripIntro=async()=>{
+ const start=page.getByRole('button',{name:'让他们试试 →',exact:true});
+ await start.waitFor({state:'visible'});
+ await wait(1300);
+ assert.equal(await ev('Stage.running'),false);
+ assert.deepEqual(await page.locator('.tag strong').allTextContents(),['0','0']);
+ assert.equal(await start.isVisible(),true);
+ await click('让他们试试 →');
+ await page.getByRole('button',{name:'后来呢？',exact:true}).waitFor({state:'visible'});
+ assert.deepEqual(await page.locator('.tag strong').allTextContents(),['7','3']);
+ assert.equal(await ev('Stage.running'),false);
+};
 try{
+await jump(3);await checkTripIntro();
 await jump(6);await wait(3900);await shot('art');assert.equal(await page.locator('.thread32 path').count(),128);assert.equal(await page.locator('.thread32~canvas').count(),64);await p('研究与署名');await shot('paper');await tap('学习算法 · 公式与反例');await p('返回');await p('素材与许可','回到结尾','自由沙箱');
 await page.getByText(/更多角色/).first().click();await wait(250);await tap('学习算法');await shot('card');
 await p('公式与反例');await shot('formula');await p('改成亏三枚');await shot('loss');assert.ok(await ev("document.body.innerText.includes('第四手　停')"));
@@ -33,7 +46,7 @@ await p('撤回这一枚','换群对手');await shot('compare');await p('看轮�
 await tap('回给率怎么算？');await shot('rate');await p('看下一笔','看下一笔');await shot('third');await p('判断顺序','看看实例','回到轮盘');
 await tap('学习实验');await tap('复读机按错');await p('回到关键一手','回到轮盘');
 if(!process.argv.includes('fast')){
-await jump(0);await p('帮它投进去','再投一枚','它还会给','打完十手 →','揭开帽子 →','换复读机试试 →','第 11 手','改改它的办法 →','试一试 →','就用这个 →','后来呢？','让复读鸭来 →','后来呢？','再看两份记录 →','看红帽的试稿 →','看不出来');
+await jump(0);await p('帮它投进去','再投一枚','它还会给','打完十手 →','揭开帽子 →','换复读机试试 →','第 11 手','改改它的办法 →','试一试 →','就用这个 →');await checkTripIntro();await p('后来呢？','让复读鸭来 →','后来呢？','再看两份记录 →','看红帽的试稿 →','看不出来');
 await page.locator('.pairTrack .track').first().locator('.mark').nth(4).click();await p('这次我投进去 →','会不一样','看看他们是谁 →','走进人群 →');
 await page.locator('.hits').first().click();await wait(160);
 }

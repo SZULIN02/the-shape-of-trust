@@ -210,7 +210,13 @@ function trip(){
    show(g,10,j?'从第 '+j+' 手起，他们又一起投币了。':'两个人还在轮流收手。','第三手只有一次意外。'+(j?'第 '+(j+2)+' 手，已经连续三手互给。':'到第十手，谁还记得那一跤？'));
    buttons(id==='tft'?[['让复读鸭来 →',()=>test('tf2t')]]:id==='tf2t'?[['换我的办法',()=>test('mine')],['再看两份记录 →',next]]:[['再改一次',()=>go('rule')],['再看两份记录 →',next]]);
   }
-  run(g,0,3,()=>{show(g,3,word('fall'),word('repeat'));buttons([['后来呢？',()=>run(g,3,10,finish,word('repeat'),'留意下一枚硬币去了哪里。')]])},'他们都打算给。','只有左边的第三手会出错。');
+  const play=()=>run(g,0,3,()=>{
+   show(g,3,word('fall'),word('repeat'));
+   buttons([['后来呢？',()=>run(g,3,10,finish,word('repeat'),'留意下一枚硬币去了哪里。')]]);
+  },'他们都打算给。','只有左边的第三手会出错。');
+  if(id!=='tft')return play();
+  show(g,0,'两个复读机相遇了。','如果其中一个不小心犯了错，会发生什么？',{noHistory:true});
+  buttons([['让他们试试 →',play]]);
  };
  test('tft');
 }
